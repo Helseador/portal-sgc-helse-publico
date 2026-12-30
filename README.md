@@ -11,7 +11,7 @@ Portal del Sistema de Gestión de Calidad (SGC) del Programa de Gestión Integra
 
 ## Uso
 
-Los botones **Abrir documento** abren los archivos de `02_Documentos_SGC/`. La vista se publica con GitHub Pages y los enlaces son rutas relativas, por lo que funcionan tanto en línea como al abrir `index.html` en local.
+Los botones **Abrir documento** abren cada documento en una pestaña nueva. Los PDF se muestran directamente en el navegador y los archivos de Excel se visualizan en una pestaña nueva mediante el visor web de Microsoft (Office Web Viewer), para evitar que el navegador los descargue automáticamente. La vista se publica con GitHub Pages.
 
 ## Vínculos
 
