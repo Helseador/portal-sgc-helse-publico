@@ -1,24 +1,18 @@
-# Portal del SGC · Grupo Helse — Vista pública de demostración
+# Portal del SGC · Grupo Helse — Vista pública
 
-Vista pública y de solo demostración del Portal del Sistema de Gestión de Calidad (SGC) del Programa de Gestión Integral (PGI) de Grupo Helse.
+Portal del Sistema de Gestión de Calidad (SGC) del Programa de Gestión Integral (PGI) de Grupo Helse, publicado para consulta y presentación.
 
 **Ver en línea:** https://helseador.github.io/portal-sgc-helse-publico/
 
-## Qué incluye
+## Contenido
 
-- La estructura del SGC en cinco niveles: Gobierno, Controles comunes, Servicio, Cliente y Evidencia.
-- La ruta del paciente, el mapa de procesos, las situaciones frecuentes y los documentos de cabecera por rol.
-- Las fichas descriptivas de los documentos generales del sistema, con su código, título y responsable.
-
-## Qué NO incluye (versión sanitizada)
-
-- No contiene los documentos oficiales (PDF ni Excel), ni el catálogo, ni las fuentes editables de Calidad.
-- No incluye la información de clientes ni carpetas restringidas.
-- Los botones de documento se muestran como **"Documento interno"** y no enlazan a archivos: los documentos oficiales se consultan únicamente en el portal interno autenticado de Grupo Helse.
-- Se neutralizaron nombres de sistemas internos.
+- `index.html` — portal con la estructura del SGC en cinco niveles, la ruta del paciente, el mapa de procesos, las situaciones frecuentes y los documentos por rol.
+- `02_Documentos_SGC/` — los 23 documentos oficiales (PDF y Excel) enlazados desde el portal: Gobierno, Controles comunes, Servicio, Cliente (incluida la carpeta de Nestlé APME) y Evidencia.
 
 ## Uso
 
-La vista es estática (`index.html` autocontenido) y se publica con GitHub Pages. Los botones de documento no abren archivos en esta versión pública; la navegación interna entre secciones sí funciona.
+Los botones **Abrir documento** abren los archivos de `02_Documentos_SGC/`. La vista se publica con GitHub Pages y los enlaces son rutas relativas, por lo que funcionan tanto en línea como al abrir `index.html` en local.
 
-> Documento de demostración. No sustituye al portal interno del SGC ni a los documentos oficiales.
+## Vínculos
+
+Los 23 marcadores `PEGAR_ENLACE_<CÓDIGO>` del HTML original ya están reemplazados por las rutas de los documentos (20 generales + 3 de Nestlé APME).
